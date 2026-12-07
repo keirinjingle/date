@@ -1,0 +1,998 @@
+[
+  {
+    "venue": "防府",
+    "grade": "F2",
+    "races": [
+      {
+        "race_number": 1,
+        "start_time": "08:50",
+        "closed_at": "08:45",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1利根正明",
+          "2邊見竜馬",
+          "3山田武",
+          "4吉良勝信",
+          "5佐藤雅彦",
+          "6中園朋亨",
+          "7瀧野勝太"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 2,
+        "start_time": "09:10",
+        "closed_at": "09:05",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1戸塚涼介",
+          "2安東宏高",
+          "3吉岡篤志",
+          "4佐々木健司",
+          "5田中会心",
+          "6山中崇弘",
+          "7田村真広"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 3,
+        "start_time": "09:31",
+        "closed_at": "09:26",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1内村泰三",
+          "2本多哲也",
+          "3北川大成",
+          "4川西康彦",
+          "5白石大輔",
+          "6田中孝法",
+          "7日浅保幸"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 4,
+        "start_time": "09:52",
+        "closed_at": "09:47",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1市本隆司",
+          "2佐藤清之",
+          "3山崎翼",
+          "4楢原由将",
+          "5隅直幸",
+          "6渡邊颯太",
+          "7白井優太朗"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 5,
+        "start_time": "10:13",
+        "closed_at": "10:08",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1菅原裕太",
+          "2小玉拓真",
+          "3池田勇人",
+          "4小原周祐",
+          "5齊藤英伊須",
+          "6小原亮哉",
+          "7竹内翼"
+        ],
+        "class_category": "初特選"
+      },
+      {
+        "race_number": 6,
+        "start_time": "10:34",
+        "closed_at": "10:29",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1寺崎舞織",
+          "2谷元音羽",
+          "3西島叶子",
+          "4松下彩也香",
+          "5高橋朋恵",
+          "6伊藤梨里花",
+          "7野寺楓"
+        ],
+        "class_category": "ガールズ予選(第１走)"
+      },
+      {
+        "race_number": 7,
+        "start_time": "10:55",
+        "closed_at": "10:50",
+        "url": "https://www.winticket.jp/keirin/hofu/racecard/2026120863?day=1",
+        "players": [
+          "1中村由香里",
+          "2伊藤優里",
+          "3高木佑真",
+          "4山本さくら",
+          "5吉村美有紀",
+          "6戸田瑞姫",
+          "7児玉碧衣"
+        ],
+        "class_category": "ガールズ予選(第１走)"
+      }
+    ]
+  },
+  {
+    "venue": "宇都宮",
+    "grade": "F1",
+    "races": [
+      {
+        "race_number": 1,
+        "start_time": "11:05",
+        "closed_at": "11:00",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1小林史也",
+          "2福田要",
+          "3高谷雅彦",
+          "4鈴木誠",
+          "5布居寛幸",
+          "6廣川泰昭",
+          "7後藤彰仁"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 2,
+        "start_time": "11:31",
+        "closed_at": "11:26",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1今井希",
+          "2真田晃",
+          "3宮本佳樹",
+          "4河上陽一",
+          "5瀧川幸広",
+          "6伊藤一貴",
+          "7志水祐彦"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 3,
+        "start_time": "11:58",
+        "closed_at": "11:53",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1坂本拓也",
+          "2高峰賢治",
+          "3藤野貴章",
+          "4五輪拓巳",
+          "5岡部芳幸",
+          "6若林耕司",
+          "7谷口力也"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 4,
+        "start_time": "12:25",
+        "closed_at": "12:20",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1上田学",
+          "2川田真也",
+          "3深澤伸介",
+          "4櫻井太士",
+          "5藤田楓",
+          "6福田真平",
+          "7春日勇人"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 5,
+        "start_time": "12:52",
+        "closed_at": "12:47",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1橋本英也",
+          "2福田拓也",
+          "3福島栄一",
+          "4小野裕次",
+          "5矢部駿人",
+          "6一ノ瀬匠",
+          "7伊原克彦"
+        ],
+        "class_category": "初特選"
+      },
+      {
+        "race_number": 6,
+        "start_time": "13:19",
+        "closed_at": "13:14",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1山崎芳仁",
+          "2塩崎隼秀",
+          "3松永将",
+          "4磯島成介",
+          "5阿竹智史",
+          "6浮島知稀",
+          "7佐藤雅春"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 7,
+        "start_time": "13:46",
+        "closed_at": "13:41",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1松本秀之慎",
+          "2芦澤大輔",
+          "3稲毛健太",
+          "4塚本瑠羽",
+          "5吉松直人",
+          "6堀兼壽",
+          "7松岡貴久"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 8,
+        "start_time": "14:13",
+        "closed_at": "14:08",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1古川尚耶",
+          "2藤井昭吾",
+          "3山口貴嗣",
+          "4武田亮",
+          "5安部貴之",
+          "6鶴良生",
+          "7稲垣裕之"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 9,
+        "start_time": "14:41",
+        "closed_at": "14:36",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1渡邉雄太",
+          "2北村信明",
+          "3大澤雄大",
+          "4田尾駿介",
+          "5桐山敬太郎",
+          "6植原琢也",
+          "7青木瑞樹"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 10,
+        "start_time": "15:09",
+        "closed_at": "15:04",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1山内卓也",
+          "2山田駿斗",
+          "3庄子信弘",
+          "4五十嵐綾",
+          "5岩井芯",
+          "6泉慶輔",
+          "7鰐淵圭佑"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 11,
+        "start_time": "15:38",
+        "closed_at": "15:33",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1山本直",
+          "2柴崎俊光",
+          "3中田健太",
+          "4牧田悠生",
+          "5松岡健介",
+          "6山根慶太",
+          "7志田龍星"
+        ],
+        "class_category": "予選"
+      },
+      {
+        "race_number": 12,
+        "start_time": "16:12",
+        "closed_at": "16:07",
+        "url": "https://www.winticket.jp/keirin/utsunomiya/racecard/2026120824?day=1",
+        "players": [
+          "1山田英明",
+          "2和田真久留",
+          "3菊池岳仁",
+          "4村田雅一",
+          "5小川真太郎",
+          "6長島大介",
+          "7松谷秀幸"
+        ],
+        "class_category": "初特選"
+      }
+    ]
+  },
+  {
+    "venue": "小倉",
+    "grade": "F1",
+    "races": [
+      {
+        "race_number": 1,
+        "start_time": "15:55",
+        "closed_at": "15:50",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1植草亮介",
+          "2新垣慶晃",
+          "3坂田学",
+          "4高橋大輝",
+          "5山根泰道",
+          "6亀谷隆一",
+          "7森岡正臣"
+        ],
+        "class_category": "一般"
+      },
+      {
+        "race_number": 2,
+        "start_time": "16:19",
+        "closed_at": "16:14",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1吉田篤史",
+          "2鈴木達也",
+          "3田中雅史",
+          "4福田健太",
+          "5太田真一",
+          "6船曳義之",
+          "7片山弘城"
+        ],
+        "class_category": "一般"
+      },
+      {
+        "race_number": 3,
+        "start_time": "16:43",
+        "closed_at": "16:38",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1樫山恭柄",
+          "2西浦仙哉",
+          "3和田誠寿",
+          "4小林圭介",
+          "5高橋幸司",
+          "6木村浩宣",
+          "7中井勇介"
+        ],
+        "class_category": "準決勝"
+      },
+      {
+        "race_number": 4,
+        "start_time": "17:07",
+        "closed_at": "17:02",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1石丸寛之",
+          "2小竹洋平",
+          "3松澤敬輔",
+          "4吉岡優太",
+          "5大竹哲也",
+          "6長野和弘",
+          "7橋本凌汰"
+        ],
+        "class_category": "準決勝"
+      },
+      {
+        "race_number": 5,
+        "start_time": "17:31",
+        "closed_at": "17:26",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1石橋慎太郎",
+          "2西森一稀",
+          "3藤原悠斗",
+          "4高倉俊宏",
+          "5小嶋敬二",
+          "6下野義城",
+          "7小林稜武"
+        ],
+        "class_category": "準決勝"
+      },
+      {
+        "race_number": 6,
+        "start_time": "17:55",
+        "closed_at": "17:50",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1格清洋介",
+          "2三ツ石康洋",
+          "3後藤悠",
+          "4前反祐一郎",
+          "5柿沼信也",
+          "6児玉慎一郎",
+          "7成清貴之"
+        ],
+        "class_category": "一般"
+      },
+      {
+        "race_number": 7,
+        "start_time": "18:19",
+        "closed_at": "18:14",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1渡辺正光",
+          "2佐川翔吾",
+          "3蓮井祐輝",
+          "4宝満大作",
+          "5荒川達郎",
+          "6福元啓太",
+          "7小川将二郎"
+        ],
+        "class_category": "一般"
+      },
+      {
+        "race_number": 8,
+        "start_time": "18:43",
+        "closed_at": "18:38",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1堀内俊介",
+          "2濱田浩司",
+          "3太田龍希",
+          "4森山智徳",
+          "5岡田泰地",
+          "6城幸弘",
+          "7山崎将幸"
+        ],
+        "class_category": "選抜"
+      },
+      {
+        "race_number": 9,
+        "start_time": "19:08",
+        "closed_at": "19:03",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1松尾透",
+          "2渡邉壘",
+          "3佐山寛明",
+          "4高木和仁",
+          "5中川聖大",
+          "6野崎将史",
+          "7福田知也"
+        ],
+        "class_category": "選抜"
+      },
+      {
+        "race_number": 10,
+        "start_time": "19:34",
+        "closed_at": "19:29",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1堤洋",
+          "2伊藤信",
+          "3森田一郎",
+          "4河端朋之",
+          "5武田豊樹",
+          "6本郷雄三",
+          "7松田治之"
+        ],
+        "class_category": "準決勝"
+      },
+      {
+        "race_number": 11,
+        "start_time": "20:01",
+        "closed_at": "19:56",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1原井博斗",
+          "2志智俊夫",
+          "3酒井雄多",
+          "4東矢圭吾",
+          "5小原丈一郎",
+          "6高橋和也",
+          "7小堀敢太"
+        ],
+        "class_category": "準決勝"
+      },
+      {
+        "race_number": 12,
+        "start_time": "20:30",
+        "closed_at": "20:25",
+        "url": "https://www.winticket.jp/keirin/kokura/racecard/2026120781?day=2",
+        "players": [
+          "1松坂洋平",
+          "2西村光太",
+          "3田中誠",
+          "4小西晴己",
+          "5岩本俊介",
+          "6西岡利起",
+          "7城戸俊潔"
+        ],
+        "class_category": "準決勝"
+      }
+    ]
+  },
+  {
+    "venue": "松阪",
+    "grade": "F2",
+    "races": [
+      {
+        "race_number": 1,
+        "start_time": "16:04",
+        "closed_at": "15:59",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1川村昭弘",
+          "2岸川哲也",
+          "3藤井凜太郎",
+          "4島田茂希",
+          "5龍門慎太郎",
+          "6中嶋響",
+          "7吉田彰久"
+        ],
+        "class_category": "チャレンジ予選"
+      },
+      {
+        "race_number": 2,
+        "start_time": "16:30",
+        "closed_at": "16:25",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1玉村元気",
+          "2藤井準也",
+          "3山本恵太郎",
+          "4中西将太郎",
+          "5大林亮介",
+          "6中山敬太郎",
+          "7樫村伸平"
+        ],
+        "class_category": "チャレンジ予選"
+      },
+      {
+        "race_number": 3,
+        "start_time": "16:55",
+        "closed_at": "16:50",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1永田吏玖",
+          "2高橋由記",
+          "3鳥丸晃順",
+          "4中野功史",
+          "5川本琢也",
+          "6鈴木雄一朗",
+          "7古田義明"
+        ],
+        "class_category": "チャレンジ予選"
+      },
+      {
+        "race_number": 4,
+        "start_time": "17:19",
+        "closed_at": "17:14",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1高佐龍太郎",
+          "2吉川誠",
+          "3田崎良太郎",
+          "4戸ノ下太郎",
+          "5倉岡慎太郎",
+          "6伊藤司",
+          "7中秀平"
+        ],
+        "class_category": "チャレンジ予選"
+      },
+      {
+        "race_number": 5,
+        "start_time": "17:43",
+        "closed_at": "17:38",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1松本詩乃",
+          "2鈴木彩夏",
+          "3佐々木恵理",
+          "4齊藤由莉",
+          "5齊藤萌",
+          "6太田瑛美",
+          "7田中月菜"
+        ],
+        "class_category": "ガールズ予選(第１走)"
+      },
+      {
+        "race_number": 6,
+        "start_time": "18:07",
+        "closed_at": "18:02",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1宮地寧々",
+          "2伊藤のぞみ",
+          "3渡口まりあ",
+          "4石田春海",
+          "5豊岡英子",
+          "6森この芽",
+          "7柳原真緒"
+        ],
+        "class_category": "ガールズ予選(第１走)"
+      },
+      {
+        "race_number": 7,
+        "start_time": "18:31",
+        "closed_at": "18:26",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1吉岡伸太郎",
+          "2前田拓也",
+          "3伊藤彰規",
+          "4中山遼太郎",
+          "5中野光太郎",
+          "6福森慎太郎",
+          "7関根健太郎"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 8,
+        "start_time": "18:55",
+        "closed_at": "18:50",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1村瀬大和",
+          "2坂本将太郎",
+          "3下沖功児",
+          "4葛西雄太郎",
+          "5秋本耀太郎",
+          "6北川紋部",
+          "7山口幸太郎"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 9,
+        "start_time": "19:21",
+        "closed_at": "19:16",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1阿部英光",
+          "2諸隈健太郎",
+          "3新井僚太郎",
+          "4助川翔太郎",
+          "5竹山慶太",
+          "6太田雅之",
+          "7高橋清太郎"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 10,
+        "start_time": "19:47",
+        "closed_at": "19:42",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1篠塚光一",
+          "2中里福太郎",
+          "3野本翔太",
+          "4高谷進太郎",
+          "5一守大葵",
+          "6大橋直人",
+          "7藤原俊太郎"
+        ],
+        "class_category": "特予選"
+      },
+      {
+        "race_number": 11,
+        "start_time": "20:15",
+        "closed_at": "20:10",
+        "url": "https://www.winticket.jp/keirin/matsusaka/racecard/2026120847?day=1",
+        "players": [
+          "1蕗澤鴻太郎",
+          "2高間悠平",
+          "3久樹克門",
+          "4梅澤忠秀",
+          "5山田敦也",
+          "6堀川敬太郎",
+          "7太刀川一成"
+        ],
+        "class_category": "初特選"
+      }
+    ]
+  },
+  {
+    "venue": "岐阜",
+    "grade": "F2",
+    "races": [
+      {
+        "race_number": 1,
+        "start_time": "20:40",
+        "closed_at": "20:35",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1岡崎昭次",
+          "2武田和也",
+          "3秋永昂人",
+          "4廣田敦士",
+          "5横瀬聡",
+          "6柴田昌樹",
+          "7清水広幸"
+        ],
+        "class_category": "チャレンジ一般"
+      },
+      {
+        "race_number": 2,
+        "start_time": "21:00",
+        "closed_at": "20:55",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1森川康輔",
+          "2佐々木英之",
+          "3杉山正和",
+          "4永田隼一",
+          "5井山和裕",
+          "6小塚潤",
+          "7南和夫"
+        ],
+        "class_category": "チャレンジ一般"
+      },
+      {
+        "race_number": 3,
+        "start_time": "21:20",
+        "closed_at": "21:15",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1大竹野裕樹",
+          "2鰐渕正利",
+          "3塚本貴雄",
+          "4藤井孝則",
+          "5林洋二",
+          "6右近陸人",
+          "7中井修"
+        ],
+        "class_category": "チャレンジ選抜"
+      },
+      {
+        "race_number": 4,
+        "start_time": "21:40",
+        "closed_at": "21:35",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1土岐幹多",
+          "2谷口幸司",
+          "3山出裕幸",
+          "4吉永和生",
+          "5富安保充",
+          "6川口聖翔",
+          "7中岡海"
+        ],
+        "class_category": "特一般"
+      },
+      {
+        "race_number": 5,
+        "start_time": "22:00",
+        "closed_at": "21:55",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1金子貴志",
+          "2竹内一暢",
+          "3井手健",
+          "4三好陽一",
+          "5加藤正法",
+          "6星島太",
+          "7中村賢二"
+        ],
+        "class_category": "特一般"
+      },
+      {
+        "race_number": 6,
+        "start_time": "22:20",
+        "closed_at": "22:15",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1宮越孝治",
+          "2川野深",
+          "3近藤範昌",
+          "4弓矢輪太郎",
+          "5枝村弘樹",
+          "6泉谷元樹",
+          "7葉狩伸泰"
+        ],
+        "class_category": "特選"
+      },
+      {
+        "race_number": 7,
+        "start_time": "22:40",
+        "closed_at": "22:35",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1小浦凪",
+          "2八尋英輔",
+          "3馬越裕之",
+          "4松尾大樹",
+          "5櫻木雄太",
+          "6天野純平",
+          "7利川寛太"
+        ],
+        "class_category": "特選"
+      },
+      {
+        "race_number": 8,
+        "start_time": "23:00",
+        "closed_at": "22:55",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1西澤優聖",
+          "2片岡遼真",
+          "3秋山貴宏",
+          "4窪田陽介",
+          "5瀬口匠",
+          "6臼井昌巨",
+          "7松木一将"
+        ],
+        "class_category": "チャレンジ決勝"
+      },
+      {
+        "race_number": 9,
+        "start_time": "23:20",
+        "closed_at": "23:15",
+        "url": "https://www.winticket.jp/keirin/gifu/racecard/2026120643?day=3",
+        "players": [
+          "1土生敦弘",
+          "2池野健太",
+          "3石田拓真",
+          "4鷲見逸喜",
+          "5好永晃",
+          "6谷澤優貴",
+          "7岩元叶馬"
+        ],
+        "class_category": "決勝"
+      }
+    ]
+  },
+  {
+    "venue": "奈良",
+    "grade": "F2",
+    "races": [
+      {
+        "race_number": 1,
+        "start_time": "20:50",
+        "closed_at": "20:45",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1小川大地",
+          "2磯村蓮太",
+          "3川上修平",
+          "4後田康成",
+          "5古城英之",
+          "6坂本佳憲",
+          "7柳澤達也"
+        ],
+        "class_category": "チャレンジ一般"
+      },
+      {
+        "race_number": 2,
+        "start_time": "21:10",
+        "closed_at": "21:05",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1小川巧",
+          "2川本恵二",
+          "3橋本大祐",
+          "4吉田勇気",
+          "5徳吉正治",
+          "6竜門孝宗",
+          "7岡田大門"
+        ],
+        "class_category": "チャレンジ一般"
+      },
+      {
+        "race_number": 3,
+        "start_time": "21:30",
+        "closed_at": "21:25",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1北宅柊麻",
+          "2北村篤",
+          "3戸田康平",
+          "4岡崎和久",
+          "5永橋武司",
+          "6楠本政明",
+          "7友永龍介"
+        ],
+        "class_category": "チャレンジ選抜"
+      },
+      {
+        "race_number": 4,
+        "start_time": "21:50",
+        "closed_at": "21:45",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1國村洋",
+          "2川島勝",
+          "3田代匠",
+          "4山田哲也",
+          "5本村隆文",
+          "6眞砂英作",
+          "7園田鉄兵"
+        ],
+        "class_category": "特一般"
+      },
+      {
+        "race_number": 5,
+        "start_time": "22:10",
+        "closed_at": "22:05",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1中釜健次",
+          "2石坂永伍",
+          "3堂村知哉",
+          "4高鍋邦彰",
+          "5武田哲二",
+          "6山田純也",
+          "7高田真幸"
+        ],
+        "class_category": "特一般"
+      },
+      {
+        "race_number": 6,
+        "start_time": "22:30",
+        "closed_at": "22:25",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1森安崇之",
+          "2吉田健市",
+          "3山田晃久",
+          "4峰重祐之介",
+          "5松岡孝高",
+          "6安藤直希",
+          "7城戸崎隆史"
+        ],
+        "class_category": "特選"
+      },
+      {
+        "race_number": 7,
+        "start_time": "22:50",
+        "closed_at": "22:45",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1上吹越直樹",
+          "2八谷誠賢",
+          "3舘泰守",
+          "4西徹",
+          "5谷口友真",
+          "6一ノ瀬貴将",
+          "7林佳宗依"
+        ],
+        "class_category": "特選"
+      },
+      {
+        "race_number": 8,
+        "start_time": "23:10",
+        "closed_at": "23:05",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1横溝貫太",
+          "2下山聖斗",
+          "3田中弘章",
+          "4林欣司",
+          "5倉松涼",
+          "6瓦田勝也",
+          "7沢田勇治"
+        ],
+        "class_category": "チャレンジ決勝"
+      },
+      {
+        "race_number": 9,
+        "start_time": "23:30",
+        "closed_at": "23:25",
+        "url": "https://www.winticket.jp/keirin/nara/racecard/2026120653?day=3",
+        "players": [
+          "1志田愛希飛",
+          "2鷲田佳史",
+          "3松田安綱",
+          "4篠原忍",
+          "5多田晃紀",
+          "6浅見隼",
+          "7松本卓也"
+        ],
+        "class_category": "決勝"
+      }
+    ]
+  }
+]
